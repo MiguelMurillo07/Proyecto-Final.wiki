@@ -62,15 +62,15 @@ Encapsulación.
 Abstracción. 
 Herencia.
 Polimorfismos.
-            6.3. Sobre el lenguaje java.
-                       6.3.1. Variables java.
-                                    6.3.1.1. Primitivos.
-                                    6.3.1.2. Objetos  
-                       6.3.2. Array. 
-                       6.3.3. Ciclos; If, While, For. 
-                                     6.3.3.1. For.
-                                     6.3.3.2. If
-                                     6.3.3.3. While
+6.3. Sobre el lenguaje java.
+   6.3.1. Variables java.
+       6.3.1.1. Primitivos.
+       6.3.1.2. Objetos  
+   6.3.2. Array. 
+   6.3.3. Ciclos; If, While, For. 
+        6.3.3.1. For.
+        6.3.3.2. If
+        6.3.3.3. While
 Metodología.  
 Análisis. 
 Diseño. 
@@ -78,7 +78,6 @@ Diagrama de las ventanas.
 Todas las ventanas.  
 Contrición.  
 Referencias.  
- 
  
  
  
@@ -161,7 +160,7 @@ Es un método de organizador de datos u objetos, estos son campos que tienen com
   6.2.4. Polimorfismo: reduce la necesidad de duplicar un código al aplicar más de una forma a cada objeto dependiendo de la situación, el mismo programa determinará el uso de este .
 
   6.3. Sobre el lenguaje Java
-Java es un lenguaje de programación ampliamente adaptado a diferentes dispositivos electrónicos así como también para el desarrollo de páginas web, inclusive incluye algunos dispositivos de smart tv, consola de videojuegos, dispositivos móviles entre otros. Tienen este lenguaje en su software programación orientada a objetos por la cual se maneja respectivamente, y debido a su portabilidad y de desarrollo de software mejorado tiene una amplia movilidad por el mercado. Java funciona por medio de instrucciones que es parte de un código de bytes, estos bytes puede efectuar en cualquier sistema operativo que admita JVM (Máquina virtual java) por lo que hace que el programa es tan efectivo a la hora de correr en cualquier lugar, la JVM analiza y ejecuta el código de java por medio de sus bytes,  
+Java es un lenguaje de programación ampliamente adaptado a diferentes dispositivos electrónicos así como también para el desarrollo de páginas web, inclusive incluye algunos dispositivos de Smart tv, consola de videojuegos, dispositivos móviles entre otros. Tienen este lenguaje en su software programación orientada a objetos por la cual se maneja respectivamente, y debido a su portabilidad y de desarrollo de software mejorado tiene una amplia movilidad por el mercado. Java funciona por medio de instrucciones que es parte de un código de bytes, estos bytes puede efectuar en cualquier sistema operativo que admita JVM (Máquina virtual java) por lo que hace que el programa es tan efectivo a la hora de correr en cualquier lugar, la JVM analiza y ejecuta el código de java por medio de sus bytes,  
 
 “En el momento de crear el lenguaje de programación java se tomó en cuanta 5 paradigmas a tener en cuenta:
 Usar la síntesis de la programación orientada a objetos.
@@ -191,8 +190,8 @@ cualquier tipo de objeto primitivo que se empiece a usar como objetos y las que 
    6.3.2. Array: es una estructura de datos que almacenan distintas cantidades del mismo, siempre y cuando sea del mismo tipo, su tamaño se debe declarar en el momento de crearlos y no se podrá cambiar, el funcionamiento de los arrays se basa por medio de matrices, con una cantidad determinada de columnas y filas las cuales depende del propio programador definir cuantas desea que tenga, después que el array sea creado se podrá guardar datos en él, a medida que se utilice el programa.
 
 
-   6.3.3. Ciclos; for-if-while: los ciclos en java permiten repetir una o muchas instrucciones cuántas veces se desee, esto permite que en efecto no sea necesario llegar a escribir 1000 lineas de codigo para un solo programa, ya que al hacer una acción de manera repetitiva no es necesario hacer esta parte, con esta parte ya planteada de que es un ciclo hablaremos de los tres tipos más importantes de ciclos, los for, if y los while.
-    6.3.3.1 For: son una estructura ciclica que permite ejecutar una o muchas líneas de código de una forma repetitiva, pero con un control de las interacciones dadas por el programador dando un valor inicial con el que empieza un ciclo hasta que se termine con algún valor deseado.
+   6.3.3. Ciclos; for-if-while: los ciclos en java permiten repetir una o muchas instrucciones cuántas veces se desee, esto permite que en efecto no sea necesario llegar a escribir 1000 líneas de código para un solo programa, ya que al hacer una acción de manera repetitiva no es necesario hacer esta parte, con esta parte ya planteada de que es un ciclo hablaremos de los tres tipos más importantes de ciclos, los for, if y los while.
+    6.3.3.1 For: son una estructura cíclica que permite ejecutar una o muchas líneas de código de una forma repetitiva, pero con un control de las interacciones dadas por el programador dando un valor inicial con el que empieza un ciclo hasta que se termine con algún valor deseado.
 
 
 for(int i = valor inicial; i <= valor final; i = i + paso)
@@ -219,4 +218,4 @@ while(condición de finalización) //por ejemplo número == 500
 
 6. Metodología. 
 6.1.Análisis.
-EL programa utilizará un modelo de ventanas en cascada, donde después de la autenticación en la ventana de ingreso desplegará una ventana de dialogo donde se podrán visualizar y seleccionar las  opciones que tendrá la aplicación: “Agregar”, “Ver”, “Modificar”, “Borrar” y “Salir”, al seleccionar cada una de las opciones se mostrará una nueva ventana en la cual están disponibles las acciones según la opción escogida, la opción “Agregar” permite llenar los espacios de nombre de la página, usuario y contraseña, contará con un botón de guardar para que dichos datos sean almacenados y así regresar a la ventana de opciones, la opción “Ver” despliega una nueva ventana donde estará el listado de las páginas guardadas,  a su vez permitirá seleccionar una de las páginas creadas para consultar sus correspondientes credenciales, una vez seleccionada se despliega una nueva ventana donde se visualizan los datos de la página seleccionada y no permitirá modificarlas o seleccionarlas, va a tener un botón de volver para regresar al listado y así mismo a la ventana de opciones. La opción “Modificar” despliega nuevamente el listado de páginas guardadas y permite seleccionarlas, al seleccionar una de ellas despliega una nueva ventana donde se verán los datos de la página guardada y además permite modificar su contenido, contará con un botón para guardar los cambios y volver al listado de páginas guardadas y a su vez volver a la ventana de opciones. La opción borrar despliega de nuevo el listado de páginas guardadas y permite seleccionar una de ellas, al seleccionarla, despliega una nueva ventana donde se verán los datos de la página guardada sin permitirl modificarlos y al final un botón de confirmación para borrar dicha información. La opción “Salir” en la ventana de opciones cerrará completamente la aplicación. 
+EL programa utilizará un modelo de ventanas en cascada, donde después de la autenticación en la ventana de ingreso desplegará una ventana de dialogo donde se podrán visualizar y seleccionar las  opciones que tendrá la aplicación: “Agregar”, “Ver”, “Modificar”, “Borrar” y “Salir”, al seleccionar cada una de las opciones se mostrará una nueva ventana en la cual están disponibles las acciones según la opción escogida, la opción “Agregar” permite llenar los espacios de nombre de la página, usuario y contraseña, contará con un botón de guardar para que dichos datos sean almacenados y así regresar a la ventana de opciones, la opción “Ver” despliega una nueva ventana donde estará el listado de las páginas guardadas,  a su vez permitirá seleccionar una de las páginas creadas para consultar sus correspondientes credenciales, una vez seleccionada se despliega una nueva ventana donde se visualizan los datos de la página seleccionada y no permitirá modificarlas o seleccionarlas, va a tener un botón de volver para regresar al listado y así mismo a la ventana de opciones. La opción “Modificar” despliega nuevamente el listado de páginas guardadas y permite seleccionarlas, al seleccionar una de ellas despliega una nueva ventana donde se verán los datos de la página guardada y además permite modificar su contenido, contará con un botón para guardar los cambios y volver al listado de páginas guardadas y a su vez volver a la ventana de opciones. La opción borrar despliega de nuevo el listado de páginas guardadas y permite seleccionar una de ellas, al seleccionarla, despliega una nueva ventana donde se verán los datos de la página guardada sin permitir modificarlos y al final un botón de confirmación para borrar dicha información. La opción “Salir” en la ventana de opciones cerrará completamente la aplicación. 
